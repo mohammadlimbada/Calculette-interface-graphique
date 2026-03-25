@@ -1,0 +1,12 @@
+# macOS metadata
+._*
+.DS_Store
+
+# IntelliJ IDEA
+.idea/
+
+# Compiled output
+out/
+
+# Eclipse/remote files
+RemoteSystemsTempFiles/
